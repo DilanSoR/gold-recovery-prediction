@@ -86,7 +86,7 @@ This means that test-set selection depends on information that would not ordinar
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/<your-username>/gold-recovery-prediction.git
+   git clone https://github.com/DilanSoR/gold-recovery-prediction.git
    cd gold-recovery-prediction
    ```
 
